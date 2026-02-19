@@ -28,6 +28,7 @@ public class EmployeeController {
 
     @GetMapping("/{id}")
     public Employee getEmployee(@PathVariable int id) {
+//yaha m id ko variable m store kralunga ek aur tarika hai query paramter denega wahi p ? deke m de sakta hu
         return service.findById(id);
     }
 
